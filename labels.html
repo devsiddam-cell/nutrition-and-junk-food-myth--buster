@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Label Lab — Unwrapped Nutrition &amp; Junk Food Myth-Buster</title>
+    <meta name="description" content="Dissect real packaged food labels, calculate sugar cubes for any serving or whole pack, and highlight disguised sugar aliases in ingredient lists." />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-mark">Unwrapped</a>
+        <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+          <a href="./index.html">Myths</a>
+          <a href="./labels.html" aria-current="page">Label Lab</a>
+          <a href="./swaps.html">Smart Swaps</a>
+          <a href="./about.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <a href="#calculator" class="btn btn-primary btn-sm">Decode a Label</a>
+          <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Lab Opener -->
+      <section class="hero-broadsheet">
+        <div class="container">
+          <div class="hero-split">
+            <div class="hero-copy">
+              <p class="kicker">
+                <span>Label Lab</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span class="muted">Read the back first</span>
+              </p>
+              <h1 class="display-title">How to read a wrapper in thirty seconds.</h1>
+              <p class="lead">
+                Marketing claims sit loud on the front; honest math hides small on the back. Inspect four sample nutrition panels, convert any gram number into sugar cubes, and catch sugar aliases in ingredient lists.
+              </p>
+              <div class="hero-actions">
+                <a href="#dissector" class="btn btn-primary">Inspect sample panels</a>
+                <a href="#calculator" class="text-link">Jump to cube calculator</a>
+              </div>
+            </div>
+
+            <div class="hero-media-col">
+              <figure class="editorial-figure">
+                <div class="media-frame">
+                  <img src="./assets/label-magnifying.jpg" alt="Glass magnifying lens next to a measuring teaspoon of sugar, four neat sugar cubes, a plain snack pouch, and fresh mint on a pale stone desk" referrerpolicy="no-referrer" />
+                  <div class="media-fallback">Nutrition label inspection desk</div>
+                </div>
+                <figcaption class="caption">
+                  <strong>Fig. 2</strong> — Measuring teaspoon and four white cubes illustrate the 4 g = 1 cube conversion rule.
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="guide-steps">
+            <div class="guide-step">
+              <div class="guide-step-num">Step 01</div>
+              <h3>Multiply by real portion</h3>
+              <p>Check whether a “serving” is only half a bowl or one-third of the bag you actually eat in one sitting.</p>
+            </div>
+            <div class="guide-step">
+              <div class="guide-step-num">Step 02</div>
+              <h3>Divide sugar grams by 4</h3>
+              <p>That simple division turns invisible numbers like 24 g into a clear visual pile of 6 sugar cubes.</p>
+            </div>
+            <div class="guide-step">
+              <div class="guide-step-num">Step 03</div>
+              <h3>Scan ingredients #1 to #3</h3>
+              <p>Ingredients are listed heaviest first. Spot refined flour (maida), palm oil, and split syrup names early.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Specimen Wrapper Dissector -->
+      <section class="section section-tint" id="dissector">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="kicker"><span>Specimen dissector</span></p>
+              <h2 class="section-title">Click any line on the label</h2>
+              <p class="body-copy">
+                Switch between four everyday packaged items, then select any row—or the ingredients box—to uncover the real serving-size math.
+              </p>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="preset-tabs" id="specimen-switcher" role="group" aria-label="Select packaged food specimen"></div>
+          </div>
+          <p class="body-copy" id="specimen-front-claim" style="margin-bottom:1.15rem; font-style:italic;"></p>
+
+          <div class="dissector-layout">
+            <div class="nutrition-sheet" id="nutrition-sheet" aria-label="Interactive nutrition facts label"></div>
+
+            <aside class="inspector-panel" aria-live="polite">
+              <p class="kicker" style="margin-bottom:0.4rem;"><span id="inspector-kicker">Inspector note</span></p>
+              <h3 class="subsection-title" id="inspector-title">Select a row to inspect</h3>
+              <div class="inspector-math" id="inspector-math">—</div>
+              <p class="body-copy" id="inspector-detail"></p>
+
+              <div class="inspector-zone-list">
+                <div style="width:100%; font-size:0.8rem; color:var(--ink-muted); margin-bottom:0.2rem;">Sugar per single listed serving:</div>
+                <div class="cube-mini-row" id="inspector-mini-cubes"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Custom Sugar-Cube Calculator -->
+      <section class="section" id="calculator">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="kicker"><span>Custom tool</span></p>
+              <h2 class="section-title">Build your own sugar-cube stack</h2>
+              <p class="body-copy">
+                Grab any wrapper from your kitchen or canteen. Enter total or added sugar per serving, adjust servings per pack, and switch between one serving or the whole packet.
+              </p>
+            </div>
+          </div>
+
+          <div class="calc-layout">
+            <form class="form-panel" onsubmit="return false;" aria-label="Custom sugar-cube calculator">
+              <div class="field">
+                <label for="calc-name">Product name (optional)</label>
+                <input type="text" id="calc-name" value="Canteen Bottled Iced Tea" placeholder="e.g., Vanilla Milkshake" />
+              </div>
+
+              <div class="field-row-2">
+                <div class="field">
+                  <label for="calc-sugar">Sugar per serving (g)</label>
+                  <input type="number" id="calc-sugar" value="18" min="0" max="200" step="0.5" />
+                  <span class="field-hint">4 g = 1 cube</span>
+                </div>
+                <div class="field">
+                  <label for="calc-servings">Servings per pack</label>
+                  <input type="number" id="calc-servings" value="2" min="1" max="20" step="1" />
+                  <span class="field-hint">Check pack top line</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>View sugar cubes for</label>
+                <div class="segmented" role="group" aria-label="Calculator scope" style="width:fit-content;">
+                  <button type="button" data-calc-scope="serving" aria-pressed="true">Per serving</button>
+                  <button type="button" data-calc-scope="pack" aria-pressed="false">Whole pack</button>
+                </div>
+              </div>
+
+              <div>
+                <div class="field-hint" style="margin-bottom:0.45rem;">Quick examples:</div>
+                <div class="preset-tabs">
+                  <button type="button" class="tab-btn" data-calc-sample data-sample-name="Cola Bottle (600 ml)" data-sample-sugar="21.2" data-sample-servings="3">600 ml cola</button>
+                  <button type="button" class="tab-btn" data-calc-sample data-sample-name="Sweetened Milkshake" data-sample-sugar="24" data-sample-servings="1">Milkshake</button>
+                  <button type="button" class="tab-btn" data-calc-sample data-sample-name="Plain Curd (100 g)" data-sample-sugar="4" data-sample-servings="1">Plain curd</button>
+                </div>
+              </div>
+            </form>
+
+            <div class="visualizer-workbench">
+              <div class="cube-stage" style="border-right:0; border-bottom:1px solid var(--rule);">
+                <div class="cube-stage-header">
+                  <h3 class="cube-stage-title" id="calc-title">Canteen Bottled Iced Tea</h3>
+                  <span class="cube-stage-meta" id="calc-meta">Per single serving</span>
+                </div>
+                <div class="cube-tray" id="calc-cube-tray" aria-live="polite"></div>
+                <div class="cube-legend-row">
+                  <span>Exact decimal fractions are shaded proportionally inside the final dashed cube.</span>
+                </div>
+              </div>
+
+              <div class="cube-readout-panel">
+                <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:1rem;">
+                  <div>
+                    <div class="readout-big" id="calc-cube-count">4.5</div>
+                    <div class="readout-unit">sugar cubes (4 g each)</div>
+                  </div>
+                  <dl class="readout-metrics" style="border:0; padding:0; gap:1.5rem;">
+                    <div class="metric-pair">
+                      <dt>Sugar weight</dt>
+                      <dd id="calc-grams">18 g</dd>
+                    </div>
+                    <div class="metric-pair">
+                      <dt>WHO 25 g ideal</dt>
+                      <dd id="calc-who-pct">72%</dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <div class="who-meter">
+                  <div class="who-meter-head">
+                    <span>Daily free-sugar guide</span>
+                    <span class="verdict-tag verdict-partial" id="calc-who-label">Near daily limit</span>
+                  </div>
+                  <div class="who-track" aria-hidden="true">
+                    <div class="who-fill is-caution" id="calc-who-fill" style="transform: scaleX(0.36);"></div>
+                    <div class="who-tick"></div>
+                  </div>
+                  <div class="who-scale">
+                    <span>0 g</span>
+                    <span>25 g ideal</span>
+                    <span>50 g+ cap</span>
+                  </div>
+                </div>
+
+                <p class="verdict-note" id="calc-note"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hidden Sugar Alias Scanner -->
+      <section class="section section-tint" id="scanner">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="kicker"><span>Ingredient decoder</span></p>
+              <h2 class="section-title">Spot disguised sugars</h2>
+              <p class="body-copy">
+                Paste any ingredient list below to highlight common syrups, extracts, and refined sweeteners manufacturers split apart across a label.
+              </p>
+            </div>
+          </div>
+
+          <div class="scanner-grid">
+            <div>
+              <div class="field">
+                <label for="scanner-input">Ingredient list text</label>
+                <textarea id="scanner-input">Wheat flour, Liquid glucose, Sugar, Palm oil, Invert sugar, Malt extract, Cocoa solids, Caramel, Salt.</textarea>
+              </div>
+              <div class="preset-tabs" style="margin-top:0.75rem;">
+                <button type="button" class="tab-btn" data-sample-ingredients="Corn grits, Sugar, Refined wheat flour, Liquid glucose, Malt extract, Honey solids (2%), Salt.">Breakfast cereal</button>
+                <button type="button" class="tab-btn" data-sample-ingredients="Roasted oats, Date syrup, Rice syrup, Cane juice crystals, Almonds, Cocoa butter.">Granola bar</button>
+                <button type="button" class="tab-btn" data-sample-ingredients="Roasted chickpeas (96%), Cold-pressed oil, Turmeric, Black pepper, Rock salt.">Roasted chana</button>
+              </div>
+              <div style="margin-top:1.15rem;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.45rem;">
+                  <span style="font-size:0.86rem; font-weight:600;">Highlighted scan</span>
+                  <span id="scanner-count" class="verdict-tag">0 matches</span>
+                </div>
+                <div class="scan-output" id="scanner-output" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="subsection-title">18 common sugar aliases</h3>
+              <p class="body-copy" style="margin-bottom:0.85rem; font-size:0.9rem;">
+                Even “natural-sounding” syrups like jaggery powder, date syrup, or agave count as free sugars once separated from whole plant fibre.
+              </p>
+              <ul class="alias-directory" id="alias-directory"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-credit-banner" aria-label="Equal project credits">
+          <div class="footer-credit-item">CMR School, Kundapally</div>
+          <div class="footer-credit-sep" aria-hidden="true"></div>
+          <div class="footer-credit-item">Powered by <a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Oroindia.com</a></div>
+        </div>
+        <div class="footer-bottom">
+          <div>Unwrapped — Nutrition &amp; Junk Food Myth-Buster. Educational resource; not medical advice.</div>
+          <nav class="footer-links" aria-label="Footer links">
+            <a href="./index.html">Myths</a>
+            <a href="./labels.html">Label Lab</a>
+            <a href="./swaps.html">Smart Swaps</a>
+            <a href="./about.html">About</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

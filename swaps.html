@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Swaps — Unwrapped Nutrition &amp; Junk Food Myth-Buster</title>
+    <meta name="description" content="Practical whole-food swaps that replace sugary drinks and ultra-processed snacks while keeping crunch, flavour, and convenience." />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-mark">Unwrapped</a>
+        <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+          <a href="./index.html">Myths</a>
+          <a href="./labels.html">Label Lab</a>
+          <a href="./swaps.html" aria-current="page">Smart Swaps</a>
+          <a href="./about.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <a href="./labels.html#calculator" class="btn btn-primary btn-sm">Decode a Label</a>
+          <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Wide Editorial Hero Banner -->
+      <section class="hero-broadsheet">
+        <div class="container">
+          <p class="kicker">
+            <span>Smart Swaps Kitchen</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="muted">Real food, real crunch</span>
+          </p>
+          <h1 class="display-title" style="max-width:22ch;">Small swaps that cut hidden sugar across the school week.</h1>
+          <p class="lead" style="margin-bottom:1.75rem;">
+            You don’t need bland food or strict diets. Pin everyday replacements below to see how many sugar cubes you save across five school days—automatically remembered on this device.
+          </p>
+
+          <figure class="editorial-figure">
+            <div class="media-frame media-frame-wide">
+              <img src="./assets/smart-swaps-board.jpg" alt="Overhead board displaying roasted chickpeas, popped lotus seeds (makhana), apple slices, whole almonds, and plain yogurt topped with pomegranate seeds" referrerpolicy="no-referrer" />
+              <div class="media-fallback">Wholesome school snack swap board</div>
+            </div>
+            <figcaption class="caption">
+              <strong>Fig. 3</strong> — Five high-crunch, zero-syrup snack swaps: popped makhana, roasted chana, sliced apple, almonds, and plain curd with pomegranate.
+            </figcaption>
+          </figure>
+
+          <div class="swap-tracker-strip" aria-live="polite">
+            <div class="swap-tracker-stats">
+              <div>
+                <span class="swap-stat-num" id="swap-plan-count">2</span>
+                <span class="caption" style="margin:0 0 0 0.35rem; font-style:normal;">swaps pinned</span>
+              </div>
+              <div>
+                <span class="swap-stat-num" id="swap-saved-cubes">50</span>
+                <span class="caption" style="margin:0 0 0 0.35rem; font-style:normal;">cubes saved / 5 days</span>
+              </div>
+              <div>
+                <span class="swap-stat-num" id="swap-saved-grams">200 g</span>
+                <span class="caption" style="margin:0 0 0 0.35rem; font-style:normal;">free sugar skipped</span>
+              </div>
+            </div>
+            <a href="#weekly-summary-section" class="btn btn-outline btn-sm">Review weekly plan</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Side-by-Side Swap Spread Ledger -->
+      <section class="section section-tint" id="swap-list">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="kicker"><span>Before &amp; after ledger</span></p>
+              <h2 class="section-title">Compare usual packs to smart swaps</h2>
+              <p class="body-copy">
+                Each spread displays inline sugar cubes (4 g each) side by side. Green-tinted swaps trim added syrups while keeping taste and fullness intact.
+              </p>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="preset-tabs" role="group" aria-label="Filter swaps by occasion">
+              <button type="button" class="tab-btn" data-swap-filter="all" aria-pressed="true">All swaps (8)</button>
+              <button type="button" class="tab-btn" data-swap-filter="drinks" aria-pressed="false">Drinks</button>
+              <button type="button" class="tab-btn" data-swap-filter="breakfast" aria-pressed="false">Breakfast</button>
+              <button type="button" class="tab-btn" data-swap-filter="snacks" aria-pressed="false">Tiffin snacks</button>
+              <button type="button" class="tab-btn" data-swap-filter="after-school" aria-pressed="false">After school</button>
+            </div>
+          </div>
+
+          <div class="swap-ledger" id="swap-ledger"></div>
+        </div>
+      </section>
+
+      <!-- Weekly Tiffin Comparison Summary -->
+      <section class="section" id="weekly-summary-section">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="kicker"><span>5-day school week impact</span></p>
+              <h2 class="section-title">Your weekly tiffin savings</h2>
+              <p class="body-copy" id="weekly-summary">Calculating your weekly savings…</p>
+            </div>
+            <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary btn-sm" id="copy-plan-btn">Copy shopping list</button>
+              <button type="button" class="btn btn-subtle btn-sm" id="clear-plan-btn">Clear plan</button>
+            </div>
+          </div>
+
+          <div class="weekly-plan-grid">
+            <div class="compare-stack-box">
+              <div class="compare-row">
+                <div class="compare-row-head">
+                  <span>Usual packaged routine</span>
+                  <span class="verdict-tag verdict-myth tabular" id="weekly-before-label">0 g</span>
+                </div>
+                <div class="cube-mini-row" id="weekly-before-tray"></div>
+              </div>
+              <div class="compare-row">
+                <div class="compare-row-head">
+                  <span>With your pinned smart swaps</span>
+                  <span class="verdict-tag verdict-good tabular" id="weekly-after-label">0 g</span>
+                </div>
+                <div class="cube-mini-row" id="weekly-after-tray"></div>
+              </div>
+            </div>
+
+            <div class="compare-stack-box">
+              <h3 class="subsection-title">Selected swaps</h3>
+              <ul class="submitted-myths-list" id="weekly-items-list" style="margin-top:0.5rem;"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hydration & Crunch Formulas -->
+      <section class="section section-tint">
+        <div class="container">
+          <div class="formula-grid">
+            <figure class="editorial-figure">
+              <div class="media-frame">
+                <img src="./assets/fresh-fruit-hydration.jpg" alt="Glass carafe of chilled water infused with lemon slices, cucumber ribbons, and fresh mint beside oranges and berries" referrerpolicy="no-referrer" />
+                <div class="media-fallback">Fresh fruit-infused water carafe</div>
+              </div>
+              <figcaption class="caption">
+                <strong>Fig. 4</strong> — Simple infused water replaces sugary bottled drinks without artificial sweeteners.
+              </figcaption>
+            </figure>
+
+            <div>
+              <p class="kicker"><span>Everyday kitchen formulas</span></p>
+              <h2 class="section-title">Three rules that make smart swaps stick</h2>
+              <ul class="formula-list">
+                <li>
+                  <h3>01. Pair sweet with fibre or protein</h3>
+                  <p>Eat whole fruit alongside peanuts, almonds, or plain curd instead of drinking juice alone—you stay energised longer through afternoon classes.</p>
+                </li>
+                <li>
+                  <h3>02. Build crunch without palm oil</h3>
+                  <p>Dry-roast makhana, chana, or puffed rice on Sunday evening and store them in an airtight jar for quick weekday tiffin packing.</p>
+                </li>
+                <li>
+                  <h3>03. Make water feel interesting</h3>
+                  <p>Chill a reusable bottle with lemon wheel, cucumber strip, or crushed mint leaves so skipping cola or sports drinks feels effortless.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-credit-banner" aria-label="Equal project credits">
+          <div class="footer-credit-item">CMR School, Kundapally</div>
+          <div class="footer-credit-sep" aria-hidden="true"></div>
+          <div class="footer-credit-item">Powered by <a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Oroindia.com</a></div>
+        </div>
+        <div class="footer-bottom">
+          <div>Unwrapped — Nutrition &amp; Junk Food Myth-Buster. Educational resource; not medical advice.</div>
+          <nav class="footer-links" aria-label="Footer links">
+            <a href="./index.html">Myths</a>
+            <a href="./labels.html">Label Lab</a>
+            <a href="./swaps.html">Smart Swaps</a>
+            <a href="./about.html">About</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

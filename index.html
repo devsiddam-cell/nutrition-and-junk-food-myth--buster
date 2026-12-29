@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unwrapped — Nutrition &amp; Junk Food Myth-Buster</title>
+    <meta name="description" content="A crisp health-editorial guide with interactive sugar-cube visualizers, myth-vs-fact ledgers, label decoding, and smart food swaps. Equally credited to CMR School, Kundapally and Oroindia.com." />
+    <meta property="og:title" content="Unwrapped — Nutrition &amp; Junk Food Myth-Buster" />
+    <meta property="og:description" content="Visualise hidden sugars in cubes, test everyday packaged food myths, and swap smartly." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-mark">Unwrapped</a>
+        <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+          <a href="./index.html" aria-current="page">Myths</a>
+          <a href="./labels.html">Label Lab</a>
+          <a href="./swaps.html">Smart Swaps</a>
+          <a href="./about.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <a href="./labels.html#calculator" class="btn btn-primary btn-sm">Decode a Label</a>
+          <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Broadsheet Split -->
+      <section class="hero-broadsheet">
+        <div class="container">
+          <div class="hero-split">
+            <div class="hero-copy">
+              <p class="kicker">
+                <span>Nutrition &amp; Junk Food Myth-Buster</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span class="muted">Edition 01</span>
+              </p>
+              <h1 class="display-title">What’s really hiding behind the front of the pack?</h1>
+              <p class="lead">
+                Glossy wrappers sell “energy,” “real fruit,” and “baked” health halos. Flip the packet over, count sugar in real 4-gram cubes, and separate clever marketing from everyday nutrition evidence.
+              </p>
+              <div class="hero-actions">
+                <a href="#sugar-visualizer" class="btn btn-primary">Visualise sugar cubes</a>
+                <a href="#myth-ledger" class="text-link">Browse myth ledger</a>
+              </div>
+
+              <div class="credit-strip" aria-label="Project credits">
+                <span class="credit-label">Created jointly by</span>
+                <span class="credit-entity">CMR School, Kundapally</span>
+                <span class="credit-divider" aria-hidden="true"></span>
+                <span class="credit-entity">Powered by <a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Oroindia.com</a></span>
+              </div>
+            </div>
+
+            <div class="hero-media-col">
+              <figure class="editorial-figure">
+                <div class="media-frame">
+                  <img src="./assets/hero-sugar-cubes.jpg" alt="White sugar cubes stacked beside a glass of fizzy amber soda contrasted against a fresh halved green apple and orange slice" referrerpolicy="no-referrer" />
+                  <div class="media-fallback">Sugar cube &amp; whole fruit comparison</div>
+                </div>
+                <figcaption class="caption">
+                  <strong>Fig. 1</strong> — Free sugar in fizzy drinks versus intact fruit fibre in a fresh apple and orange.
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="editorial-fact-row" aria-label="Quick reference benchmarks">
+            <div class="fact-cell">
+              <div class="fact-num">4 g</div>
+              <div class="fact-desc">Free sugar in 1 standard sugar cube (≈ 1 level tsp)</div>
+            </div>
+            <div class="fact-cell">
+              <div class="fact-num">25 g</div>
+              <div class="fact-desc">WHO ideal daily target (~6.25 sugar cubes)</div>
+            </div>
+            <div class="fact-cell">
+              <div class="fact-num">50 g</div>
+              <div class="fact-desc">WHO upper daily ceiling (~12.5 sugar cubes)</div>
+            </div>
+            <div class="fact-cell">
+              <div class="fact-num">18+</div>
+              <div class="fact-desc">Disguised sugar names used on food labels</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Interactive Sugar-Cube Visualizer -->
+      <section class="section section-tint" id="sugar-visualizer">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="kicker"><span>Interactive workbench</span></p>
+              <h2 class="section-title">Sugar-cube visualizer</h2>
+              <p class="body-copy">
+                Grams on a tiny wrapper are hard to picture. Select an everyday snack or drink below—and toggle how many servings you actually finish—to stack the hidden sugar in real 4 g cubes.
+              </p>
+            </div>
+            <a href="./labels.html#calculator" class="text-link">Enter your own wrapper →</a>
+          </div>
+
+          <div class="visualizer-workbench">
+            <div class="visualizer-controls-bar">
+              <div class="preset-tabs" id="preset-tabs" role="group" aria-label="Select packaged food or drink"></div>
+              <div class="segmented" role="group" aria-label="Serving multiplier">
+                <button type="button" data-multiplier="1" aria-pressed="true">1×</button>
+                <button type="button" data-multiplier="2" aria-pressed="false">2×</button>
+                <button type="button" data-multiplier="3" aria-pressed="false">3×</button>
+              </div>
+            </div>
+
+            <div class="visualizer-grid">
+              <div class="cube-stage">
+                <div class="cube-stage-header">
+                  <h3 class="cube-stage-title" id="home-cube-title">Cola can</h3>
+                  <span class="cube-stage-meta" id="home-cube-meta">330 ml can</span>
+                </div>
+
+                <div class="cube-tray" id="home-cube-tray" aria-live="polite" aria-label="Visual stack of sugar cubes"></div>
+
+                <div class="cube-legend-row">
+                  <span>Each shaded cube equals 4 g (≈ 1 tsp) of sugar. Red-edged cubes sit past the 25 g WHO daily ideal.</span>
+                  <span class="tabular"><strong>Ref:</strong> 6.25 cubes = 25 g</span>
+                </div>
+              </div>
+
+              <div class="cube-readout-panel">
+                <div>
+                  <div class="readout-big" id="home-cube-count">8.8</div>
+                  <div class="readout-unit" id="home-cube-unit">sugar cubes (4 g each)</div>
+                </div>
+
+                <dl class="readout-metrics">
+                  <div class="metric-pair">
+                    <dt>Total sugar</dt>
+                    <dd id="home-sugar-grams">35 g</dd>
+                  </div>
+                  <div class="metric-pair">
+                    <dt>WHO 25 g ideal</dt>
+                    <dd id="home-who-pct">140%</dd>
+                  </div>
+                </dl>
+
+                <div class="who-meter">
+                  <div class="who-meter-head">
+                    <span>Daily free-sugar guide</span>
+                    <span class="verdict-tag verdict-myth" id="home-who-label">Above WHO 25 g ideal</span>
+                  </div>
+                  <div class="who-track" aria-hidden="true">
+                    <div class="who-fill is-high" id="home-who-fill" style="transform: scaleX(0.7);"></div>
+                    <div class="who-tick" title="WHO ideal 25 g mark"></div>
+                  </div>
+                  <div class="who-scale">
+                    <span>0 g</span>
+                    <span>25 g ideal</span>
+                    <span>50 g+ cap</span>
+                  </div>
+                </div>
+
+                <p class="verdict-note" id="home-verdict-note"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Myth vs Fact Editorial Ledger -->
+      <section class="section" id="myth-ledger">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="kicker"><span>Editorial archive</span></p>
+              <h2 class="section-title">Eight packaged-food myths, checked</h2>
+              <p class="body-copy">
+                Tap any headline to open the nutrition fact, serving-size catch, and what to scan on the back of the pack before buying.
+              </p>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="preset-tabs" role="group" aria-label="Filter myths by category">
+              <button type="button" class="tab-btn" data-myth-filter="all" aria-pressed="true">All myths (8)</button>
+              <button type="button" class="tab-btn" data-myth-filter="drinks" aria-pressed="false">Drinks</button>
+              <button type="button" class="tab-btn" data-myth-filter="breakfast" aria-pressed="false">Breakfast</button>
+              <button type="button" class="tab-btn" data-myth-filter="snacks" aria-pressed="false">Snacks</button>
+              <button type="button" class="tab-btn" data-myth-filter="labels" aria-pressed="false">Labels</button>
+            </div>
+          </div>
+
+          <div class="ledger-list">
+            <article class="ledger-item" data-category="drinks">
+              <button type="button" class="ledger-trigger" aria-expanded="false">
+                <span class="ledger-index">01</span>
+                <div>
+                  <div class="ledger-claim-meta">
+                    <span class="verdict-tag verdict-myth">MYTH</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Drinks</span>
+                  </div>
+                  <h3 class="ledger-claim-title">“Packaged mango juice is just as healthy as a fresh mango.”</h3>
+                </div>
+                <span class="ledger-toggle-label">Read fact</span>
+              </button>
+              <div class="ledger-panel" hidden>
+                <div>
+                  <p class="ledger-fact-text">
+                    Most 200 ml fruit drink cartons contain only 15–20% pulp concentrate, water, and added cane sugar—stripping out the intact dietary fibre that slows sugar absorption. In a whole mango, fibre acts like a gentle brake for blood glucose.
+                  </p>
+                  <div class="cube-mini-row" data-mini-grams="26"></div>
+                  <span class="caption"> · 26 g free sugar in a 200 ml carton (6.5 cubes)</span>
+                </div>
+                <div class="ledger-check-box">
+                  <h4>Check on the pack</h4>
+                  <p>Read the percentage printed right next to the fruit name in the ingredients list. Anything under 50% is mostly sweetened water.</p>
+                  <a href="./labels.html" class="text-link">Inspect the mango carton label →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="ledger-item" data-category="breakfast">
+              <button type="button" class="ledger-trigger" aria-expanded="false">
+                <span class="ledger-index">02</span>
+                <div>
+                  <div class="ledger-claim-meta">
+                    <span class="verdict-tag verdict-myth">MYTH</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Breakfast</span>
+                  </div>
+                  <h3 class="ledger-claim-title">“Brown bread is automatically whole wheat bread.”</h3>
+                </div>
+                <span class="ledger-toggle-label">Read fact</span>
+              </button>
+              <div class="ledger-panel" hidden>
+                <div>
+                  <p class="ledger-fact-text">
+                    Colour proves nothing. Many commercial brown loaves rely primarily on refined wheat flour (maida) darkened with caramel colour (INS 150a/d) or roasted malt extract to look rustic and wholesome.
+                  </p>
+                </div>
+                <div class="ledger-check-box">
+                  <h4>Check on the pack</h4>
+                  <p>Ingredient #1 must explicitly state “Whole wheat flour (atta)”—ideally 60% or higher—with no caramel colour listed.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ledger-item" data-category="snacks">
+              <button type="button" class="ledger-trigger" aria-expanded="false">
+                <span class="ledger-index">03</span>
+                <div>
+                  <div class="ledger-claim-meta">
+                    <span class="verdict-tag verdict-partial">PARTIAL TRUTH</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Snacks</span>
+                  </div>
+                  <h3 class="ledger-claim-title">“Baked chips are a guilt-free everyday health snack.”</h3>
+                </div>
+                <span class="ledger-toggle-label">Read fact</span>
+              </button>
+              <div class="ledger-panel" hidden>
+                <div>
+                  <p class="ledger-fact-text">
+                    Baking trims some frying oil compared with deep-fried wafers, which is a modest plus. Yet baked crisps are still made from refined potato flakes, corn starch, high sodium, and maltodextrin seasoning—low in fibre and easy to overeat.
+                  </p>
+                </div>
+                <div class="ledger-check-box">
+                  <h4>Smart swap</h4>
+                  <p>Trade a 50 g bag for dry-roasted makhana or chana tossed with turmeric and pepper for crisp crunch plus real protein and fibre.</p>
+                  <a href="./swaps.html" class="text-link">See snack swaps →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="ledger-item" data-category="drinks">
+              <button type="button" class="ledger-trigger" aria-expanded="false">
+                <span class="ledger-index">04</span>
+                <div>
+                  <div class="ledger-claim-meta">
+                    <span class="verdict-tag verdict-myth">MYTH</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Drinks</span>
+                  </div>
+                  <h3 class="ledger-claim-title">“You need a sports drink after a 30-minute recess game.”</h3>
+                </div>
+                <span class="ledger-toggle-label">Read fact</span>
+              </button>
+              <div class="ledger-panel" hidden>
+                <div>
+                  <p class="ledger-fact-text">
+                    Electrolyte sports drinks were designed for endurance athletes losing heavy sweat for over an hour straight. For routine PE class or playground games, a 500 ml bottle adds roughly 30 g of sugar you didn’t need to replace.
+                  </p>
+                  <div class="cube-mini-row" data-mini-grams="30"></div>
+                  <span class="caption"> · 30 g sugar in one 500 ml bottle (7.5 cubes)</span>
+                </div>
+                <div class="ledger-check-box">
+                  <h4>Smart swap</h4>
+                  <p>Chilled water plus a pinch of lemon and salt (nimbu paani without heaped sugar) hydrates cleanly at zero excess sugar.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ledger-item" data-category="breakfast">
+              <button type="button" class="ledger-trigger" aria-expanded="false">
+                <span class="ledger-index">05</span>
+                <div>
+                  <div class="ledger-claim-meta">
+                    <span class="verdict-tag verdict-myth">MYTH</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Breakfast</span>
+                  </div>
+                  <h3 class="ledger-claim-title">“Low-fat flavoured yogurt means it’s light and low-sugar.”</h3>
+                </div>
+                <span class="ledger-toggle-label">Read fact</span>
+              </button>
+              <div class="ledger-panel" hidden>
+                <div>
+                  <p class="ledger-fact-text">
+                    When food makers skim fat away, texture and richness disappear—so they commonly stir in sugar syrups, corn starch, and fruit concentrates. One tiny 100 g cup often carries 12–16 g of total sugar.
+                  </p>
+                  <div class="cube-mini-row" data-mini-grams="14"></div>
+                  <span class="caption"> · 14 g sugar in a 100 g cup (3.5 cubes)</span>
+                </div>
+                <div class="ledger-check-box">
+                  <h4>Check on the pack</h4>
+                  <p>Plain unsweetened curd naturally has ~4 g milk lactose per 100 g. Any number sharply above 6 g usually signals added sweetener.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ledger-item" data-category="labels">
+              <button type="button" class="ledger-trigger" aria-expanded="false">
+                <span class="ledger-index">06</span>
+                <div>
+                  <div class="ledger-claim-meta">
+                    <span class="verdict-tag verdict-myth">MYTH</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Labels</span>
+                  </div>
+                  <h3 class="ledger-claim-title">“‘Zero trans fat’ on the front guarantees none inside.”</h3>
+                </div>
+                <span class="ledger-toggle-label">Read fact</span>
+              </button>
+              <div class="ledger-panel" hidden>
+                <div>
+                  <p class="ledger-fact-text">
+                    Labelling rules allow values under a small per-serving threshold (such as 0.2 g or 0.5 g per serving) to round down to “0 g.” Eating several servings of bakery biscuits or puffs lets trace amounts add up quickly.
+                  </p>
+                </div>
+                <div class="ledger-check-box">
+                  <h4>Check on the pack</h4>
+                  <p>Scan the ingredients for “partially hydrogenated vegetable oil” or “vanaspati / bakery shortening.”</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ledger-item" data-category="snacks">
+              <button type="button" class="ledger-trigger" aria-expanded="false">
+                <span class="ledger-index">07</span>
+                <div>
+                  <div class="ledger-claim-meta">
+                    <span class="verdict-tag verdict-myth">MYTH</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Snacks</span>
+                  </div>
+                  <h3 class="ledger-claim-title">“Cereal and energy bars beat a banana before tuition or sports.”</h3>
+                </div>
+                <span class="ledger-toggle-label">Read fact</span>
+              </button>
+              <div class="ledger-panel" hidden>
+                <div>
+                  <p class="ledger-fact-text">
+                    Many chewy snack bars are held together with liquid glucose, invert sugar syrup, and palm oil compound. A single 40 g bar can deliver more free sugar than two digestive biscuits with less lasting fullness than whole fruit and nuts.
+                  </p>
+                  <div class="cube-mini-row" data-mini-grams="13"></div>
+                  <span class="caption"> · 13 g sugar in a 40 g bar (3.25 cubes)</span>
+                </div>
+                <div class="ledger-check-box">
+                  <h4>Smart swap</h4>
+                  <p>Pair one fresh banana with 8 roasted almonds for steady carbohydrates, potassium, and zero wrapper syrups.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ledger-item" data-category="labels">
+              <button type="button" class="ledger-trigger" aria-expanded="false">
+                <span class="ledger-index">08</span>
+                <div>
+                  <div class="ledger-claim-meta">
+                    <span class="verdict-tag verdict-partial">DECEPTIVE</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Labels</span>
+                  </div>
+                  <h3 class="ledger-claim-title">“If sugar isn’t ingredient #1, the packet must be low-sugar.”</h3>
+                </div>
+                <span class="ledger-toggle-label">Read fact</span>
+              </button>
+              <div class="ledger-panel" hidden>
+                <div>
+                  <p class="ledger-fact-text">
+                    Ingredients are ranked by weight. Manufacturers routinely split sweetness across three or four names—sugar, maltodextrin, liquid glucose, and honey solids—so each sits lower on the list even while sugar dominates combined weight.
+                  </p>
+                </div>
+                <div class="ledger-check-box">
+                  <h4>Try the scanner</h4>
+                  <p>Paste any ingredient list into our Alias Scanner to highlight all 18 disguised sugar names automatically.</p>
+                  <a href="./labels.html#scanner" class="text-link">Open Alias Scanner →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rapid Myth or Fact Check -->
+      <section class="section section-tint" id="quick-check">
+        <div class="container">
+          <div class="quiz-box">
+            <div>
+              <p class="kicker">
+                <span>Quick check</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span class="muted" id="quiz-progress">Question 1 of 5</span>
+              </p>
+              <h2 class="quiz-statement" id="quiz-statement">Loading question...</h2>
+              <div class="quiz-controls">
+                <button type="button" class="btn btn-outline" id="quiz-btn-myth">Myth</button>
+                <button type="button" class="btn btn-outline" id="quiz-btn-fact">Fact</button>
+                <button type="button" class="btn btn-primary" id="quiz-btn-next" hidden>Next question</button>
+              </div>
+              <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+            </div>
+            <div class="quiz-scoreboard">
+              <div class="kicker" style="margin-bottom:0.25rem;"><span>Session score</span></div>
+              <div class="quiz-score-num"><span id="quiz-score">0</span> / <span id="quiz-total">5</span></div>
+              <p class="body-copy" style="font-size:0.88rem; margin:0.45rem 0 1rem;">
+                Test your instincts on everyday supermarket claims—no sign-in needed.
+              </p>
+              <button type="button" class="btn btn-subtle btn-sm" id="quiz-btn-reset">Restart check</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-credit-banner" aria-label="Equal project credits">
+          <div class="footer-credit-item">CMR School, Kundapally</div>
+          <div class="footer-credit-sep" aria-hidden="true"></div>
+          <div class="footer-credit-item">Powered by <a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Oroindia.com</a></div>
+        </div>
+        <div class="footer-bottom">
+          <div>Unwrapped — Nutrition &amp; Junk Food Myth-Buster. Educational resource; not medical advice.</div>
+          <nav class="footer-links" aria-label="Footer links">
+            <a href="./index.html">Myths</a>
+            <a href="./labels.html">Label Lab</a>
+            <a href="./swaps.html">Smart Swaps</a>
+            <a href="./about.html">About</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
